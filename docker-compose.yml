@@ -1,12 +1,13 @@
 volumes:
   overpass-db:
 
-version: '3.8'
+version: "3.8"
 services:
   overpass:
     # specify the image here
     image: wiktorn/overpass-api:0.7.62
     container_name: overpass
+    entrypoint: docker-entrypoint.pbf-only.sh
     # uncomment if you want to build the image yourself
     # build: .
     ports:
